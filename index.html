@@ -1,0 +1,76 @@
+ <title>Login Page</title>
+            <style>
+                body {
+                    font-family: Arial, sans-serif;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+                    height: 100vh;
+                    background-color: #f0f0f0;
+                    margin: 0;
+
+                }
+                input {
+                    margin: 10px;
+                    padding: 10px;
+                    width: 200px;
+                    border: 1px solid #ccc;
+                    border-radius: 6px; 
+                    
+                }
+                .message {
+                    margin-top: 20px;
+                    font-size: 16px;
+                }
+
+            </style>
+            <h1>LOGIN PAGE</h1>
+
+<body>
+    <!DOCTYPE html>
+    <html lang="en">        
+        <input type="text" id="username" placeholder="Enter username">
+        <input type="password" id="password" placeholder="Enter password">
+        <button onclick="login()">Login</button>
+        <div class="message" id="message"></div>
+    </div>
+    
+    <script>
+    function login() {
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+      const message = document.getElementById("message");
+      
+      if (username === "admin" && password === "1234") {
+          message.style.color = "green";
+          message.textContent = "Login successful!";
+        } else {
+            message.style.color = "red";
+            message.textContent = "Invalid username or password.";
+        }
+    }
+    </script>
+
+</body>
+</html>
+<style>
+button {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #2980b9;
+  transform: scale(1.05);
+}
+</style>
+    
+
+<!-- Username: admin  || Password: 1234 -->
